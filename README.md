@@ -41,6 +41,38 @@ This workflow is shared so others can test and report results.
   - ComfyUI-GGUF (for GGUF models)
 - Models (place in the correct folders):
 
+---
+
+## H3 Multishot Installation
+
+You need the **H3 Multishot** custom nodes for the H3 Clip Loader to work.
+
+### Option 1: Manual install (recommended)
+
+1. Open terminal and go to your ComfyUI folder:
+   ```bash
+   cd /path/to/ComfyUI/custom_nodes
+   ```
+
+2. Clone the repo:
+   ```bash
+   git clone https://github.com/jlucasmcrell/ComfyUI-H3-Multishot.git
+   ```
+
+3. Restart ComfyUI.
+
+### Option 2: ComfyUI Manager
+
+1. Open ComfyUI Manager
+2. Search for **H3 Multishot**
+3. Install and restart
+
+After installation you should see nodes like:
+- `H3ClipLoaderAny`
+- Other H3-related loaders
+
+---
+
 ### Models
 
 | Type | File | Folder |
