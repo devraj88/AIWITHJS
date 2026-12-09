@@ -2,7 +2,8 @@
 
 Free workflow for testing **MiniMax H3** on a **16GB Mac Mini M4** with ComfyUI.
 
-**Channel:** [AI WITH JS DEV](https://www.youtube.com/@AIWithJsDev)
+**Channel:** [AI WITH JS DEV](https://www.youtube.com/@AIWithJsDev)  
+**GitHub:** https://github.com/devraj88/AIWITHJS.git
 
 ---
 
@@ -84,6 +85,8 @@ Workaround: disconnect audio before saving, or use VHS Video Combine.
 ---
 
 ## Support & Updates
+
+**Workflow & Source:** https://github.com/devraj88/AIWITHJS.git
 
 If this helped you, consider supporting more local AI experiments:
 
