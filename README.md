@@ -1,79 +1,68 @@
-# MiniMax H3 ComfyUI Workflow (16GB Mac Mini)
+# MiniMax H3 on a 16GB Mac Mini M4 — Honest ComfyUI Test
 
-Free workflow for testing **MiniMax H3** on a **16GB Mac Mini M4** with ComfyUI.
+Free workflow and honest results from testing **MiniMax H3** on a base **16GB Mac Mini M4** with ComfyUI 0.47.x.
 
 **Channel:** [AI WITH JS DEV](https://www.youtube.com/@AIWithJsDev)  
+**Medium Article:** https://medium.com/@aiwithjsdev/minimax-h3-on-a-16gb-mac-mini-m4-honest-comfyui-0-47-5-38cde6b65cf4?sharedUserId=aiwithjsdev  
 **GitHub:** https://github.com/devraj88/AIWITHJS.git
 
 ---
 
-## What this workflow is
+## What You Get
 
-This is the Pika H3 Flex / MiniMax H3 workflow I tested on a base 16GB Mac Mini M4.
+This is the exact Pika H3 Flex / MiniMax H3 workflow I tested on 16GB Apple Silicon.
 
-It includes:
-- GGUF model support (Turbo Q4)
-- FP32 Video VAE (recommended on Mac)
+Included:
+- GGUF Turbo model support
+- FP32 Video VAE (recommended for Mac)
 - Audio VAE
 - H3 Clip Loader setup
 - Resolution and duration controls
 
 ---
 
-## Important Notes (Honest Results)
+## Honest Results on 16GB Mac Mini M4
 
-On **16GB Mac Mini M4**:
+- Generations take **several hours**
+- You can get **black video** output
+- Audio often crashes (`avcodec_send_frame` / NaN audio)
+- Quality is lower than **LTX 2.5** on the same machine
+- Best chance of success: very low resolution + short duration
 
-- Generations can take **several hours**
-- You may get **black video** or audio errors (`avcodec_send_frame` / NaN audio)
-- Quality is lower than LTX 2.5 on the same hardware
-- Best results need very low resolution and short duration
-
-This workflow is shared so others can test and report results.
+Shared so others can test and compare results.
 
 ---
 
 ## Requirements
 
-- ComfyUI (tested on 0.47.x)
+- ComfyUI 0.47.x (tested up to 0.47.5)
 - Custom nodes:
-  - H3 Multishot / H3 Clip Loader
-  - ComfyUI-GGUF (for GGUF models)
-- Models (place in the correct folders):
+  - H3 Multishot (for H3 Clip Loader)
+  - ComfyUI-GGUF
+- Models listed below
 
 ---
 
 ## H3 Multishot Installation
 
-You need the **H3 Multishot** custom nodes for the H3 Clip Loader to work.
+### Manual (recommended)
 
-### Option 1: Manual install (recommended)
+```bash
+cd /path/to/ComfyUI/custom_nodes
+git clone https://github.com/jlucasmcrell/ComfyUI-H3-Multishot.git
+```
 
-1. Open terminal and go to your ComfyUI folder:
-   ```bash
-   cd /path/to/ComfyUI/custom_nodes
-   ```
+Restart ComfyUI.
 
-2. Clone the repo:
-   ```bash
-   git clone https://github.com/jlucasmcrell/ComfyUI-H3-Multishot.git
-   ```
+### Via ComfyUI Manager
 
-3. Restart ComfyUI.
+Search for **H3 Multishot** → Install → Restart.
 
-### Option 2: ComfyUI Manager
-
-1. Open ComfyUI Manager
-2. Search for **H3 Multishot**
-3. Install and restart
-
-After installation you should see nodes like:
-- `H3ClipLoaderAny`
-- Other H3-related loaders
+After install you should see `H3ClipLoaderAny` and related nodes.
 
 ---
 
-### Models
+## Models
 
 | Type | File | Folder |
 |------|------|--------|
@@ -85,47 +74,52 @@ After installation you should see nodes like:
 
 ---
 
-## Recommended Settings for 16GB Mac
+## Recommended Settings (16GB Mac)
 
-- Resolution: **512×288** or lower (or ~0.2–0.25 megapixels)
+- Resolution: **512×288** or lower (~0.2–0.25 MP)
 - Duration: **1–3 seconds** for testing
 - Video VAE: **FP32**
-- Steps: Turbo settings (4–6 steps)
-- Disconnect audio if you hit save errors
+- Steps: Turbo (4–6 steps)
+- Disconnect audio if save crashes
 
 ---
 
 ## How to Use
 
-1. Install required custom nodes
+1. Install H3 Multishot + ComfyUI-GGUF
 2. Download the models above
 3. Load the workflow JSON
-4. Adjust resolution and duration
+4. Lower resolution and duration
 5. Run and check the output folder
 
 ---
 
 ## Known Issues on Mac / MPS
 
-- Black video output (especially T2V)
+- Black video (especially Text-to-Video)
 - Audio encoding crash (`avcodec_send_frame() returned 22`)
 - Very slow generation
-- Memory pressure on 16GB
+- High memory pressure on 16GB
 
-Workaround: disconnect audio before saving, or use VHS Video Combine.
+**Workaround:** Disconnect the audio stream before saving, or use VHS Video Combine.
 
 ---
 
-## Support & Updates
+## Links
 
-**Workflow & Source:** https://github.com/devraj88/AIWITHJS.git
+- **Medium (full write-up):** https://medium.com/@aiwithjsdev/minimax-h3-on-a-16gb-mac-mini-m4-honest-comfyui-0-47-5-38cde6b65cf4?sharedUserId=aiwithjsdev
+- **YouTube Video:** https://youtu.be/iNLtNcbBmDc
+- **GitHub:** https://github.com/devraj88/AIWITHJS.git
+- **Buy Me a Coffee:** https://buymeacoffee.com/aiwithjsdev
 
-If this helped you, consider supporting more local AI experiments:
+---
 
-**Buy Me a Coffee:** https://buymeacoffee.com/aiwithjsdev
+## Support
+
+If this helped, support more local AI tests on Apple Silicon:
 
 - Subscribe: https://www.youtube.com/@AIWithJsDev
-- Comment your Mac model + RAM so others can compare results
+- Comment your Mac model + RAM
 
 ---
 
