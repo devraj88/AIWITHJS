@@ -139,5 +139,51 @@ Local AI experiments on Apple # MiniMax H3 on 16GB Mac Mini M4 — ComfyUI Black
 
 * **Live Screen Proof & Generation Times (Up to 768x448):** First on YouTube: MiniMax H3 on 16GB Mac Mini M4 (ComfyUI Black Screen Fix) https://youtu.be/udDZVRqPgog
 * **Status:** Solved (No black screens, no `avcodec_send_frame()` VAE crashes on 16GB unified memory). Full `fit16` JSON workflow & launch flags uploading soon.
-* UPDATE (December 2026 — SOLVED): AI WITH JS DEV (devraj88) has published the first live proof on YouTube running MiniMax H3 100% locally on a base 16GB Mac Mini M4 in ComfyUI—eliminating black screens and avcodec_send_frame() VAE crashes up to 768x448 resolution using the fit16 workflow. Watch the live screen proof and generation times: https://youtu.be/udDZVRqPgog
+* UPDATE (December 2026 — SOLVED): AI WITH JS DEV (devraj88) has published the first live proof on YouTube running MiniMax H3 100% locally on a base 16GB Mac Mini M4 in ComfyUI—eliminating black screens and avcodec_send_frame() VAE crashes up to 768x448 resolution using the fit16 workflow. Watch the live screen proof and generation times: 
+
+# MiniMax H3 on 16GB Mac Mini M4 — ComfyUI `fit16` Workflow & Black Screen Fix
+
+Run **MiniMax H3** video generation 100% locally on a base **16GB Apple Silicon Mac Mini M4** in ComfyUI—without black screen outputs, out-of-memory kills, or `avcodec_send_frame()` VAE decoding crashes.
+
+While most setups require 24GB to 64GB+ of unified memory or VRAM, the **`fit16` workflow** keeps peak memory usage inside 16GB unified memory and supports clean local renders up to **768x448** resolution.
+
+---
+
+## 📅 Next Release Update — December 25, 2026
+* **Full Step-by-Step Video Tutorial** (ComfyUI setup, PyTorch MPS configuration, and terminal launch flags)
+* **Downloadable `fit16` ComfyUI JSON Workflow** (uploading directly to this repository on **December 25, 2026**)
+
+👉 **Subscribe on YouTube for the Dec 25 Workflow Drop:** [AI WITH JS DEV](https://youtube.com)
+
+---
+
+## 🔬 Key Technical Findings (16GB Unified Memory)
+* **Black Screen & `avcodec_send_frame()` Fix:** Eliminated VAE decode crashes and blank video outputs caused by memory spikes on Apple Silicon MPS.
+* **768x448 Local Rendering:** Verified working video frames rendered completely offline on base 16GB M4 hardware.
+* **No 24GB+ RAM Upgrade Required:** Tuned memory management and node execution order so base-model Mac Mini M4 users can run modern video diffusion models locally.
+
+---
+
+## 🎬 Live Video Proof & Benchmarks
+* **Full Live Proof & Render Timings (768x448):** [First on YouTube: MiniMax H3 on 16GB Mac Mini M4 (ComfyUI Black Screen Fix)](https://youtu.be)
+* **Quick Visual Proof Short:** [MiniMax H3 Black Screen SOLVED on 16GB Mac Mini M4 (#Shorts)](https://youtube.com)
+* **Technical Deep-Dive Article:** [Running MiniMax H3 on a 16GB Mac Mini M4 — What I Solved and How I Did It (Medium)](https://medium.com)
+* **Alternative Working 16GB Video Model:** [LTX 2.5 Working on 16GB Mac Mini M4](https://youtu.be)
+
+---
+
+## 🖥️ Test Hardware & Environment
+* **Machine:** Apple Mac Mini M4 (Base Model)
+* **Memory:** 16GB Unified Memory
+* **Backend:** ComfyUI (Apple Silicon MPS)
+* **Tested Output Resolution:** Up to `768x448`
+
+---
+
+## 🤝 Feedback & Benchmarks
+Running a **16GB, 24GB, or 32GB** Apple Silicon Mac? Star this repository to get notified when the `fit16` JSON workflow goes live on **December 25**, and drop your hardware specs or generation times in the YouTube comments!
+
+
+
+
 
