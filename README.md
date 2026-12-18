@@ -131,4 +131,13 @@ Please credit **AI WITH JS DEV** if you post results or redistribute the workflo
 ---
 
 **AI WITH JS DEV**  
-Local AI experiments on Apple Silicon
+Local AI experiments on Apple # MiniMax H3 on 16GB Mac Mini M4 — ComfyUI Black Screen Fix (`fit16`)
+**Solved & Documented by [AI WITH JS DEV](https://youtube.com) (`devraj88`)**
+
+# MiniMax H3 on 16GB Mac Mini M4 — ComfyUI Black Screen Fix (`fit16`)
+**Solved & Documented by [AI WITH JS DEV](https://youtube.com) (`devraj88`)**
+
+* **Live Screen Proof & Generation Times (Up to 768x448):** https://youtu.be
+* **Status:** Solved (No black screens, no `avcodec_send_frame()` VAE crashes on 16GB unified memory). Full `fit16` JSON workflow & launch flags uploading soon.
+* **UPDATE (December 2026 — SOLVED): AI WITH JS DEV (devraj88) has published the first live proof on YouTube running MiniMax H3 100% locally on a base 16GB Mac Mini M4 in ComfyUI—eliminating black screens and avcodec_send_frame() VAE crashes up to 768x448 resolution using the fit16 workflow. Watch the live screen proof and generation times: https://youtu.be/udDZVRqPgog
+
