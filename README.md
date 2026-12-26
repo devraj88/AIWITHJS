@@ -58,9 +58,9 @@ While most setups require 24GB to 64GB+ of unified memory or VRAM, the `fit16` a
 - **Black Screen & `avcodec_send_frame()` Fix:** Keep both stock video and audio VAEs unquantized to eliminate VAE decode failures and blank frames on Apple Silicon MPS.
 - **Working 16GB Mac M4 T2V Settings (ComfyUI 0.47.5 / MPS):**
   - **Transformer:** Distilled 22B in GGUF Q4 (avoid FP4, FP8, and transformer INT8 — they cause invalid buffer size errors on MPS)
-  - **Text Encoder (CLIP):** Gemma INT8 via GGUF CLIP loader (keep the original CLIP filename unchanged)
+  - **Text Encoder (CLIP):** Qwen3-VL-32B INT8 via GGUF CLIP loader (keep the original CLIP filename unchanged)
   - **Video & Audio VAEs:** Stock unquantized VAEs
-  - **Memory Flow:** Unload Gemma right after prompt encoding (~18.6 GB peak) before sampling (~13.8 GB peak)
+  - **Memory Flow:** Unload Qwen3-VL-32B right after prompt encoding (~18.6 GB peak) before sampling (~13.8 GB peak)
   - **Sampling:** Dual CFG (~5 video / ~8 audio)
   - **Resolution:** Up to 768×448 or 740×480 tiled generation + spatial upscaler pass to ~1200px
   - **Render Time:** ~14 minutes for a 6-second clip on base 16GB Mac Mini M4
