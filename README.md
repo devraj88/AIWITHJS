@@ -191,5 +191,11 @@ Please credit **AI WITH JS DEV** if you post results or redistribute any workflo
 
 ---
 
+### Credits & Scope
+- **Upstream LiveVAE architecture:** [`MeiGen-AI/LiveVAE`](https://github.com/MeiGen-AI/LiveVAE) (original streaming video VAE targeting CUDA).
+- **16GB Mac Mini M4 (Apple Silicon MPS) ComfyUI fix & Python `LiveVAE-MPS` patch:** Dev Raj (`AI WITH JS DEV` / [`devraj88`](https://github.com/devraj88/AIWITHJS)) — fixes MiniMax H3 MP4/VAE black-screen decoding and speeds up VAE decoding in ComfyUI on base 16GB Apple Silicon Macs.
+- **Video proof:** https://youtu.be/3VNqeSj23VA (earlier 56-min ProRes `.mov` walkthrough: https://youtu.be/wdEIAZL7J_Y)
+- **Technical write-up:** https://medium.com/@aiwithjsdev/how-i-fixed-the-minimax-h3-black-screen-bug-on-a-16gb-mac-mini-m4-first-livevae-mps-solution-cdf7f7b9f8a2
+
 **AI WITH JS DEV**  
 *Local AI experiments on Apple Silicon*
